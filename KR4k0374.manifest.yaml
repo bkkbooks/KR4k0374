@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR4k0374/v1
+canonical_location: https://kanripo.org/bkk/KR4k0374/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 和苞漢趙記一卷
+  identifiers:
+    krp: KR4k0374
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0374.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0374_001.yaml, hash: 'sha256:990ae2e8b679651c5541f73f552404f60c6a554c56ff5cc769a8fc4319103f18'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0374_001.markers.yaml, hash: 'sha256:3d22121b0cc1c68f0b23c81c53c6617eac8143d0f82933bae802eeb4da00335b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0374_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 791
+  label: 和苞漢趙記
+  type: section
+  level: 1
+hash: sha256:579a38462ad9f39a50c860865d50212ca1eade15da7a48f39017d210443d27d7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
