@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0374/v1
 canonical_location: https://kanripo.org/bkk/KR4k0374/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 和苞漢趙記一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0374_001.yaml, hash: 'sha256:2bfdee948545ef0aaaf3a475c8c8c0c4c4ffac5dc3b2bf47f4fa2c2b23c8037c'}
+  - {seq: 1, filename: KR4k0374_001.yaml, hash: 'sha256:c56c05b511b77eb5060162f5eb1834242c6fce88091c9c6746d0443ce1ccaece'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0374_001.markers.yaml, hash: 'sha256:b36628751ec4f4cd20224b0b4c2fba6772584a055f3bc450ec244837f133cc67'}
+  - {seq: 1, role: markers, filename: assets/KR4k0374_001.markers.yaml, hash: 'sha256:e3105367d5b8d7637282880f201188c476e4f103e25c755a347f379364f80d3f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 和苞漢趙記
   type: section
   level: 1
-hash: sha256:895b8768feb2d24b9238309e8a4d57da2de7edad6aee921598b30871755a0307
+hash: sha256:f73ddabbc85583d70d59d05fd749156f429b9abdd76a19ab4dc3a886c13c3b1f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
